@@ -75,6 +75,7 @@ typings/
 .env
 .env.*
 !.env.template
+!.env.example
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
